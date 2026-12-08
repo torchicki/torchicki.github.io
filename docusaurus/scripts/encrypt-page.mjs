@@ -11,7 +11,7 @@ async function main() {
 
   // Docusaurusのビルド出力先
   const candidates = [
-    'build/docs/company/project-info/index.html',
+    'build/docs/pc/Splunk/Configs/index.html',
     'build/docs/company/project-info.html',
   ];
 
