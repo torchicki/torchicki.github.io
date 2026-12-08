@@ -1,0 +1,1 @@
+ssh  -i ..\scp\WebServer.pem ec2-user@tol2chicken.click

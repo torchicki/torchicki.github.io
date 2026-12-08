@@ -1,0 +1,1 @@
+Compress-Archive -Path D:\Dev\git\WebServer\docusaurus\build -DestinationPath D:\Dev\git\WebServer\build.zip
