@@ -215,7 +215,7 @@ https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?even
 パスワード変更試行を記録する。
 実行者はアカウントの所有者自身。  
 新しいパスワードがパスワードポリシーを満たしていない場合等は失敗として記録される。  
-変更の際にユーザがパスワードを間違えた場合、このイベントは記録されず [4771](#4771)や[4776](4776)が記録される。
+変更の際にユーザがパスワードを間違えた場合、このイベントは記録されず [4771](#4771)や[4776](#4776)が記録される。
 
 https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4723
 https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventid=4723
@@ -267,7 +267,7 @@ https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/se
 https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4771
 
 
-### 4776
+### 4776  
 https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4776
 
 

@@ -19,5 +19,5 @@ title: "Collections"
   data type.
 
 データ型を指定する。  
-フィールド名は[transforms.conf](/splunk/configs/#transformsconf)で定義する[fields_list](/splunk/configs/#fields_list--string)を参照する。
+フィールド名は[transforms.conf](/docs/pc/splunk/configs/#transformsconf)で定義する[fields_list](/docs/pc/splunk/configs/#fields_list--string)を参照する。
 
