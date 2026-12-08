@@ -10,7 +10,7 @@ title: "Squid"
 
 #### access_log
 アクセスログに用いるフォーマットを指定する。  
-フォーマットは[logformat](/docs/pc/squid/#logformat)で定義する。
+フォーマットは[logformat](/docs/pc/Squid/#logformat)で定義する。
 
 #### http_port
 Squidで用いるポートを指定する。  

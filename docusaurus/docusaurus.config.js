@@ -122,11 +122,11 @@ const config = {
             items: [
               {
                 label: 'PC',
-                to: '/docs/pc/top',
+                to: '/docs/pc/Top',
               },
               {
                 label: 'Game',
-                to: '/docs/game/top',
+                to: '/docs/game/Top',
               },
             ],
           },
