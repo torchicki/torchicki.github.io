@@ -41,12 +41,6 @@ jobs:
         run: npm run build
         working-directory: ./docusaurus
 
-      - name: Encrypt private page
-        run: node scripts/encrypt-page.mjs
-        working-directory: ./docusaurus
-        env:
-          PAGE_PASSWORD: ${{ secrets.PAGE_PASSWORD }}
-
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
